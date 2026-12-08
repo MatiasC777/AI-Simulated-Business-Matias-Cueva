@@ -789,9 +789,8 @@ with tabs[2]:
 
         months_t = list(range(1, 13))
         if ext_choice.startswith("Seasonal"):
-            st.latex(r"D(t) = D_0 \left(1 + 0.20 \sin\left(\frac{2\pi(t - 1)}{12}\right)\right), \quad t \in \{1, \dots, 12\}")
-ight)
-ight), \quad t \in \{1, \dots, 12\}")
+           st.latex(r"D(t) = D_0 \left(1 + 0.20 \sin\left(\frac{2\pi(t - 1)}{12}\right)\right), \quad t \in \{1, \dots, 12\}")
+st.caption("Assumed fictional seasonality...")
             st.caption("Assumed fictional seasonality: period = 12 months, peak at t = 4 (1.20 * D0), minimum at t = 10 (0.80 * D0). Extrapolation beyond 12 months requires verified market data.")
             unclipped = [precalc_seasonal_demand(t, d0_val) for t in months_t]
         else:
